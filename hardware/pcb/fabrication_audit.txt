@@ -2,9 +2,9 @@ THERMOSTAT BASE PCB — REVISION 1.2
 READ-ONLY SOURCE AUDIT
 
 Audit input
-- Final SQLite project: ../../base_pcb.eprj
+- Final SQLite project: hardware/pcb/base_pcb.eprj
 - Rechecked after replacing the main project from the validated staging copy.
-- Validator: hardware/rev1.2/validate_revision.py
+- Validator: hardware/pcb/validate_revision.py
 - Run date: 2026-11-07
 - This report covers decoded EasyEDA schematic/PCB records only. Native DRC,
   DFM, and final Gerber/archive checks are separate release gates.
@@ -46,6 +46,3 @@ Scope and limitations
   .epro schematic and PCB records exactly match the saved project documents.
 - See validation.txt for native DRC results and gerber_audit.txt for the
   separate fabrication-layer inspection.
-- The repository also contains unrelated worktree changes in the climate/UI
-  module YAML files and an untracked native project export under base/; those
-  are outside this PCB audit.

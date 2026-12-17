@@ -2,7 +2,7 @@ THERMOSTAT BASE PCB — REVISION 1.2
 READ-ONLY GERBER AUDIT
 
 Input
-- Archive: hardware/rev1.2/thermostat_rev1.2_gerbers.zip
+- Archive: hardware/pcb/thermostat_rev1.2_gerbers.zip
 - Extracted for inspection under /tmp/thermostat-gerber-final
 - Archive CRC check: PASS (zipfile.testzip() returned None)
 
@@ -47,8 +47,8 @@ Power-fix pad/route presence
 
 Independent render
 - Gerbonara-rendered copper-only outputs were saved for visual review:
-  hardware/rev1.2/gerber_top.svg and gerber_top.png;
-  hardware/rev1.2/gerber_bottom.svg and gerber_bottom.png.
+  hardware/pcb/gerber_top.svg and gerber_top.png;
+  hardware/pcb/gerber_bottom.svg and gerber_bottom.png.
 - These renders are visual review artifacts, not a fabrication DFM engine and
   not proof of full electrical connectivity.
 - Gerbonara emitted one non-fatal Excellon warning: `G90` appears after the

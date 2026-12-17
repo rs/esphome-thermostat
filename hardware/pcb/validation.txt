@@ -56,14 +56,15 @@ Design verification
   ripple, temperature, and reverse-current behavior require bench tests.
 
 Files
-- ../../base_pcb.eprj is the editable revision 1.2 project.
-- ../../base_pcb.epro and base_pcb_rev1.2_protected.epro are identical
-  portable revision 1.2 projects with libraries.
+- base_pcb.eprj is the editable revision 1.2 project.
+- base_pcb.epro is the portable revision 1.2 project with libraries.
 - thermostat_rev1.2_gerbers.zip is the fabrication layer/drill archive.
 - thermostat_rev1.2_bom.csv and thermostat_rev1.2_placement.csv are native
   assembly exports; confirm component orientation in the assembler's preview.
-- ../rev1.1/base_pcb_rev1.1_mirrored.epro contains the earlier mirrored
-  revision 1.1 design.
+
+To verify the files from hardware/pcb, run
+  shasum -a 256 -c SHA256SUMS
+  python3 validate_revision.py base_pcb.eprj --epro base_pcb.epro
 
 References
 https://www.ti.com/lit/ds/symlink/lm66100.pdf

@@ -4,6 +4,8 @@ Project documentation for an **ESPHome-based thermostat UI** built on the
 **[Waveshare ESP32-S3-Touch-LCD-4B](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-4B)**
 platform.
 
+![Wall-mounted thermostat in heating mode with a 22.0° target and a 19.5° room temperature](docs/images/thermostat-on-wall.webp)
+
 ## Project Overview
 
 This project targets a wall-mounted smart thermostat experience powered by ESPHome.
@@ -25,12 +27,20 @@ Typical peripherals and capabilities:
 - ESP32-S3 Wi-Fi connectivity
 - GPIO/I2C/SPI expansion for sensors and controls
 
-The default base PCB is revision 1.2 with the mirrored Waveshare header
-and LM66100 display power protection.
-Open the [portable EasyEDA Pro project](base_pcb.epro) or the
-[editable project](base_pcb.eprj). The [revision 1.2 fabrication files](hardware/rev1.2/)
-include Gerbers, the bill of materials, and component placement.
-The [revision 1.1 project](hardware/rev1.1/base_pcb_rev1.1_mirrored.epro) is also available.
+The [revision 1.2 base PCB](hardware/pcb/) has a mirrored Waveshare header
+and LM66100 display power protection. Open the
+[editable EasyEDA Pro project](hardware/pcb/base_pcb.eprj) or import the
+[portable export](hardware/pcb/base_pcb.epro). The same directory contains
+the Gerbers, bill of materials, and component placement files.
+
+The [printable wall mount](hardware/wall-mount/) holds the PCB and clips onto
+the display. It includes OpenSCAD source, latch tests, and STL export instructions.
+
+![Exploded view of the printed wall mount, revision 1.2 base PCB, and Waveshare 4B display](docs/images/thermostat-exploded.webp)
+
+The renders show the LVGL interface with sample temperatures.
+The [side view](docs/images/thermostat-cooling-detail.webp) shows the mount's
+vents and the display's buttons and USB-C ports.
 
 ## Software Stack
 
