@@ -1,25 +1,26 @@
 # Wall Thermostat for Home Assistant
 
-Turn up the heat as you walk past, or say “Hey Jarvis, set the living room
-to 22 degrees.” This DIY thermostat puts a 4-inch touchscreen and two
-physical buttons on the wall so anyone can adjust the temperature without
-opening an app.
+This DIY thermostat puts your Home Assistant heating and cooling controls
+on the wall, with a 4-inch touchscreen, two physical buttons, and hands-free
+voice control through Assist.
 
 <p>
   <img src="docs/images/thermostat-on-wall.webp" width="52%" alt="Wall-mounted thermostat in heating mode, set to 22 °C with the room at 19.5 °C">
   <img src="docs/images/thermostat-cooling-detail.webp" width="46.2%" alt="Side view of the thermostat in cooling mode, showing the two buttons and vented mount">
 </p>
 
-Changes at the wall show up on your Home Assistant dashboard. When an
-automation turns the heat down overnight, the display follows.
+## Key features
 
-- **Drag the white dot** to set the temperature. The bright orange or blue arc
-  shows the gap between the room temperature and your target.
-- **Press a side button** to wake the screen and adjust the target by 0.5 °C.
-- **Switch modes and fan speeds** from the same screen, using the options
-  your system supports.
-- **Use Assist hands-free** with “Okay Nabu” or “Hey Jarvis.” Hear replies
-  on the thermostat or a speaker in the room.
+- A **ready-to-use ESPHome package** bundles the display, controls, sensors,
+  and voice assistant in a single [`thermostat.yaml`](thermostat.yaml) import.
+- The **LVGL interface** recreates the look and feel of Home Assistant’s
+  thermostat card. Temperature, mode, and fan settings stay in sync with
+  your climate entity.
+- The base PCB accepts **24 V DC input only**.
+- An optional **temperature and humidity sensor** exposes the thermostat’s
+  own room readings to Home Assistant as two separate entities.
+- An optional **ambient light sensor** adjusts screen brightness and uses
+  sudden changes in light to infer presence and wake the display.
 
 ## Build your own
 
@@ -27,8 +28,7 @@ automation turns the heat down overnight, the display follows.
 
 The [3D-printed wall mount](hardware/wall-mount/) holds the [base PCB](hardware/pcb/).
 The [Waveshare ESP32-S3-Touch-LCD-4B](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-4B)
-clips onto the front. Optional sensors adjust the screen brightness and
-report room temperature and humidity to Home Assistant.
+clips onto the front.
 
 **[Follow the setup guide](docs/setup.md)** to install ESPHome and connect
 the thermostat to an existing Home Assistant climate entity.
